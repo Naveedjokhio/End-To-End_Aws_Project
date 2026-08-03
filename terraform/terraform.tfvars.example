@@ -1,0 +1,5 @@
+aws_region            = "ap-south-1"
+project_name          = "cricket-pipeline"
+cricket_api_key       = "YOUR_CRICKETDATA_API_KEY_HERE"
+cricket_api_base_url  = "https://api.cricketdata.org/v1"
+s3_bucket_name        = "cricket-pipeline-raw-CHANGE-THIS-TO-UNIQUE-NAME"

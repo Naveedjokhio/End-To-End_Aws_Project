@@ -1,0 +1,72 @@
+id: cricket_pipeline_daily
+namespace: cricket
+
+description: |
+  Cricket data pipeline: extract -> load -> crawl -> build silver+gold (dbt) -> notify.
+  Fully automated — one Execute click runs the entire Bronze -> Silver -> Gold flow.
+
+tasks:
+  - id: extract_raw
+    type: io.kestra.plugin.aws.lambda.Invoke
+    accessKeyId: "{{ secret('AWS_ACCESS_KEY_ID') }}"
+    secretKeyId: "{{ secret('AWS_SECRET_ACCESS_KEY') }}"
+    region: ap-south-1
+    functionArn: "arn:aws:lambda:ap-south-1:701706761771:function:cricket-pipeline-batch"
+    functionPayload: "{}"
+
+  - id: load_to_processed
+    type: io.kestra.plugin.aws.glue.StartJobRun
+    accessKeyId: "{{ secret('AWS_ACCESS_KEY_ID') }}"
+    secretKeyId: "{{ secret('AWS_SECRET_ACCESS_KEY') }}"
+    region: ap-south-1
+    jobName: cricket-pipeline-raw-to-processed
+    wait: true
+    maxDuration: PT15M
+
+  - id: run_crawler
+    type: io.kestra.plugin.scripts.shell.Commands
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+    containerImage: amazon/aws-cli:latest
+    env:
+      AWS_ACCESS_KEY_ID: "{{ secret('AWS_ACCESS_KEY_ID') }}"
+      AWS_SECRET_ACCESS_KEY: "{{ secret('AWS_SECRET_ACCESS_KEY') }}"
+      AWS_DEFAULT_REGION: ap-south-1
+    commands:
+      - |
+        aws glue start-crawler --name cricket-pipeline-processed-crawler
+        for i in $(seq 1 40); do
+          STATE=$(aws glue get-crawler --name cricket-pipeline-processed-crawler --query "Crawler.State" --output text)
+          echo "Crawler state: $STATE"
+          if [ "$STATE" = "READY" ]; then
+            echo "Crawler finished."
+            break
+          fi
+          sleep 15
+        done
+
+  - id: build_silver_gold
+    type: io.kestra.plugin.scripts.shell.Commands
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      volumes:
+        - "C:/Users/DELL/OneDrive/Desktop/cricket-pipeline_aws/dbt_cricket:/dbt"
+        - "C:/Users/DELL/.dbt:/root/.dbt"
+    containerImage: python:3.12-slim
+    env:
+      AWS_ACCESS_KEY_ID: "{{ secret('AWS_ACCESS_KEY_ID') }}"
+      AWS_SECRET_ACCESS_KEY: "{{ secret('AWS_SECRET_ACCESS_KEY') }}"
+      AWS_DEFAULT_REGION: ap-south-1
+    commands:
+      - pip install --quiet --no-cache-dir dbt-athena-community
+      - cd /dbt && dbt run --profiles-dir /root/.dbt
+
+  - id: notify_dashboard
+    type: io.kestra.plugin.core.log.Log
+    message: "Pipeline complete — Silver + Gold refreshed, Streamlit dashboard will show new data on next query/cache clear."
+
+triggers:
+  - id: daily_schedule
+    type: io.kestra.plugin.core.trigger.Schedule
+    cron: "0 3 * * *"
+    disabled: true

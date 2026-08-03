@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  cricket-dashboard:
+    build: .
+    container_name: cricket-pipeline-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - AWS_REGION=ap-south-1
+      - ATHENA_DATABASE=cricket_processed_db
+      - ATHENA_OUTPUT_LOCATION=s3://cricket-pipeline-raw-df8e6c82/athena-results/
+    volumes:
+      - ${USERPROFILE}/.aws:/root/.aws:ro
+    restart: unless-stopped

@@ -1,0 +1,47 @@
+{
+  "apikey": "df8e6c82-2f3f-475b-9657-5261f7dfeab7",
+  "data": {
+    "id": "5a25c097-b127-4df0-925b-aab7743db3ae",
+    "name": "Namibia Women vs Tanzania Women, 7th Match, Womens T20I Quadrangular Series in Namibia 2026",
+    "matchType": "t20",
+    "status": "Tanzania Women opt to bat",
+    "venue": "High Performance Oval, Windhoek",
+    "date": "2026-07-25",
+    "dateTimeGMT": "2026-07-25T07:30:00",
+    "teams": [
+      "Namibia Women",
+      "Tanzania Women"
+    ],
+    "teamInfo": [
+      {
+        "name": "Namibia Women",
+        "shortname": "NAMW",
+        "img": "https://g.cricapi.com/iapi/1128-637877082812217889.webp?w=48"
+      },
+      {
+        "name": "Tanzania Women",
+        "shortname": "TAN-W",
+        "img": "https://g.cricapi.com/iapi/3614-638101761273860958.webp?w=48"
+      }
+    ],
+    "tossWinner": "tanzania women",
+    "tossChoice": "bat",
+    "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+    "fantasyEnabled": false,
+    "bbbEnabled": false,
+    "hasSquad": false,
+    "matchStarted": true,
+    "matchEnded": false
+  },
+  "status": "success",
+  "info": {
+    "hitsToday": 8,
+    "hitsUsed": 1,
+    "hitsLimit": 100,
+    "credits": 0,
+    "server": 2,
+    "queryTime": 11.9707,
+    "s": 0,
+    "cache": 0
+  }
+}

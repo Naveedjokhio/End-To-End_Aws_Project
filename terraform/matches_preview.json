@@ -1,0 +1,744 @@
+{
+  "apikey": "df8e6c82-2f3f-475b-9657-5261f7dfeab7",
+  "data": [
+    {
+      "id": "6a53c574-0f0c-4bbe-868d-887da3cb9ce3",
+      "name": "South Africa vs Bangladesh, 3rd T20I, Bangladesh tour of South Africa, 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-12-13",
+      "dateTimeGMT": "2026-12-13T12:30:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "1cd63113-c402-40a1-bd72-5799f6ff1fdf",
+      "name": "South Africa vs Bangladesh, 2nd T20I, Bangladesh tour of South Africa, 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-12-12",
+      "dateTimeGMT": "2026-12-12T12:30:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "60a36fb9-a213-420f-a8d7-d3b2f0ee193d",
+      "name": "South Africa vs Bangladesh, 1st T20I, Bangladesh tour of South Africa, 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-12-10",
+      "dateTimeGMT": "2026-12-10T16:00:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "da4ca7a7-5af5-416a-80ab-423402df01b3",
+      "name": "South Africa vs Bangladesh, 3rd ODI, Bangladesh tour of South Africa, 2026",
+      "status": "",
+      "venue": "",
+      "date": "2026-12-07",
+      "dateTimeGMT": "2026-12-07T11:30:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "2e81a313-a74e-43c0-b358-a637a164e908",
+      "name": "South Africa vs Bangladesh, 2nd ODI, Bangladesh tour of South Africa, 2026",
+      "status": "",
+      "venue": "",
+      "date": "2026-12-04",
+      "dateTimeGMT": "2026-12-04T11:30:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "3d4c3c1b-d256-40eb-831a-1fc8b8e9d326",
+      "name": "South Africa vs Bangladesh, 1st ODI, Bangladesh tour of South Africa, 2026",
+      "status": "",
+      "venue": "",
+      "date": "2026-12-01",
+      "dateTimeGMT": "2026-12-01T11:30:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "5c8b50aa-a500-4da5-bb12-88fdaed9a7ce",
+      "name": "South Africa vs Bangladesh, 2nd Test, Bangladesh tour of South Africa, 2026",
+      "status": "",
+      "venue": "",
+      "date": "2026-11-23",
+      "dateTimeGMT": "2026-11-23T08:00:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "320358a9-db5c-4a12-abc1-c2a983b19341",
+      "name": "South Africa vs Bangladesh, 1st Test, Bangladesh tour of South Africa, 2026",
+      "status": "",
+      "venue": "",
+      "date": "2026-11-15",
+      "dateTimeGMT": "2026-11-15T08:00:00",
+      "teams": [
+        "South Africa",
+        "Bangladesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh",
+          "shortname": "BAN",
+          "img": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48"
+        },
+        {
+          "name": "South Africa",
+          "shortname": "RSA",
+          "img": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48"
+        }
+      ],
+      "series_id": "7acadb0c-bc4e-4c91-8c47-7bbe53f2227b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "eb513949-1b62-465c-bd66-fca6940565c0",
+      "name": "Tbc vs Tbc, Final, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "Match starts at Aug 10, 11:00 GMT",
+      "venue": "TBC, TBC",
+      "date": "2026-08-10",
+      "dateTimeGMT": "2026-08-10T11:00:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "aae19db7-5e5a-4916-be29-ba6193c386e3",
+      "name": "Tbc vs Tbc, Qualifier 2, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "Match starts at Aug 09, 09:30 GMT",
+      "venue": "TBC, TBC",
+      "date": "2026-08-09",
+      "dateTimeGMT": "2026-08-09T09:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "b7186581-0303-4ab4-b9b9-b3b94461b9a1",
+      "name": "Tbc vs Tbc, Eliminator, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "Match starts at Aug 08, 11:30 GMT",
+      "venue": "TBC, TBC",
+      "date": "2026-08-08",
+      "dateTimeGMT": "2026-08-08T11:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "0b5e4787-e72b-4bac-8392-a753cb3b07c3",
+      "name": "Tbc vs Tbc, Qualifier 1, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "Match starts at Aug 08, 07:30 GMT",
+      "venue": "Lotus Sports Club Ground, Lusaka",
+      "date": "2026-08-08",
+      "dateTimeGMT": "2026-08-08T07:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "79568a77-5f4e-44a8-969f-cd0b4a0ca6c9",
+      "name": "Asian Stars vs Bangladesh Tigers, 15th Match, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-08-07",
+      "dateTimeGMT": "2026-08-07T11:30:00",
+      "teams": [
+        "Asian Stars",
+        "Bangladesh Tigers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Asian Stars",
+          "shortname": "AS",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Bangladesh Tigers",
+          "shortname": "BT",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "4b9796d4-ea34-4acd-b791-e7692bb5c051",
+      "name": "Pakistan Panthers vs Sri Lankan Lions, 14th Match, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-08-07",
+      "dateTimeGMT": "2026-08-07T07:30:00",
+      "teams": [
+        "Pakistan Panthers",
+        "Sri Lankan Lions"
+      ],
+      "teamInfo": [
+        {
+          "name": "Pakistan Panthers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Sri Lankan Lions",
+          "shortname": "SLL",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "110c8c85-03cd-48fb-9a7f-7625a4b2a28f",
+      "name": "Indian Royals vs Afghanistan Pathans, 13th Match, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-08-06",
+      "dateTimeGMT": "2026-08-06T11:30:00",
+      "teams": [
+        "Indian Royals",
+        "Afghanistan Pathans"
+      ],
+      "teamInfo": [
+        {
+          "name": "Afghanistan Pathans",
+          "shortname": "AP",
+          "img": "https://g.cricapi.com/iapi/1-637877075587179422.webp?w=48"
+        },
+        {
+          "name": "Indian Royals",
+          "shortname": "IR",
+          "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "89d12e78-e549-4dd6-b407-8d69bc187295",
+      "name": "Pakistan Panthers vs Bangladesh Tigers, 12th Match, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-08-06",
+      "dateTimeGMT": "2026-08-06T07:30:00",
+      "teams": [
+        "Pakistan Panthers",
+        "Bangladesh Tigers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Bangladesh Tigers",
+          "shortname": "BT",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Pakistan Panthers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "f32bd15c-10b2-42f3-be41-b68856e33f98",
+      "name": "Asian Stars vs Indian Royals, 11th Match, Asian Legends League 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-08-05",
+      "dateTimeGMT": "2026-08-05T09:30:00",
+      "teams": [
+        "Asian Stars",
+        "Indian Royals"
+      ],
+      "teamInfo": [
+        {
+          "name": "Asian Stars",
+          "shortname": "AS",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Indian Royals",
+          "shortname": "IR",
+          "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
+        }
+      ],
+      "series_id": "5e852493-c5c5-4ed0-9888-c1abd5e9713a",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "d7a79f6e-87ed-41b8-be3f-bb3ac764167b",
+      "name": "Tbc vs Tbc, Final, Womens T20 Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "Match starts at Jul 30, 12:00 GMT",
+      "venue": "High Performance Oval, Windhoek",
+      "date": "2026-07-30",
+      "dateTimeGMT": "2026-07-30T12:00:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "7f1af414-5983-43f2-b02f-c80ad2280362",
+      "name": "Tbc vs Tbc, 3rd Place Play-off, Womens T20 Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "Match starts at Jul 30, 07:30 GMT",
+      "venue": "High Performance Oval, Windhoek",
+      "date": "2026-07-30",
+      "dateTimeGMT": "2026-07-30T07:30:00",
+      "teams": [
+        "Tbc",
+        "Tbc"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tbc",
+          "shortname": "TBC",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "1fa3bd8a-4bac-4ebb-b022-aba8281467e3",
+      "name": "Tanzania Women vs Uganda Women, 12th Match, Womens T20 Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-07-28",
+      "dateTimeGMT": "2026-07-28T12:00:00",
+      "teams": [
+        "Tanzania Women",
+        "Uganda Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tanzania Women",
+          "shortname": "TAN-W",
+          "img": "https://g.cricapi.com/iapi/3614-638101761273860958.webp?w=48"
+        },
+        {
+          "name": "Uganda Women",
+          "shortname": "UGAW",
+          "img": "https://g.cricapi.com/iapi/1135-637877086844153505.webp?w=48"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "2ede8246-e8e5-414b-98ac-72ae89232467",
+      "name": "Namibia Women vs Hong Kong, China Women, 11th Match, Womens T20 Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-07-28",
+      "dateTimeGMT": "2026-07-28T07:30:00",
+      "teams": [
+        "Namibia Women",
+        "Hong Kong"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hong Kong",
+          "shortname": "HKG",
+          "img": "https://g.cricapi.com/iapi/611-637877089158155520.webp?w=48"
+        },
+        {
+          "name": "Namibia Women",
+          "shortname": "NAMW",
+          "img": "https://g.cricapi.com/iapi/1128-637877082812217889.webp?w=48"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "278a67eb-76f6-4881-aa6b-f164cffb6a90",
+      "name": "Namibia Women vs Uganda Women, 10th Match, Womens T20 Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-07-27",
+      "dateTimeGMT": "2026-07-27T12:00:00",
+      "teams": [
+        "Namibia Women",
+        "Uganda Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Namibia Women",
+          "shortname": "NAMW",
+          "img": "https://g.cricapi.com/iapi/1128-637877082812217889.webp?w=48"
+        },
+        {
+          "name": "Uganda Women",
+          "shortname": "UGAW",
+          "img": "https://g.cricapi.com/iapi/1135-637877086844153505.webp?w=48"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "d8418e67-7eb7-4502-8977-52956fbd1358",
+      "name": "Hong Kong, China Women vs Tanzania Women, 9th Match, Womens T20 Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "",
+      "venue": "",
+      "date": "2026-07-27",
+      "dateTimeGMT": "2026-07-27T07:30:00",
+      "teams": [
+        "Hong Kong"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hong Kong",
+          "shortname": "HKG",
+          "img": "https://g.cricapi.com/iapi/611-637877089158155520.webp?w=48"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "685a5ac9-74f3-40af-99a7-7d06d05dba8a",
+      "name": "Hong Kong, China Women vs Uganda Women, 8th Match, Womens T20I Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "Match starts at Jul 25, 12:00 GMT",
+      "venue": "High Performance Oval, Windhoek",
+      "date": "2026-07-25",
+      "dateTimeGMT": "2026-07-25T12:00:00",
+      "teams": [
+        "Hong Kong"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hong Kong",
+          "shortname": "HKG",
+          "img": "https://g.cricapi.com/iapi/611-637877089158155520.webp?w=48"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "5a25c097-b127-4df0-925b-aab7743db3ae",
+      "name": "Namibia Women vs Tanzania Women, 7th Match, Womens T20I Quadrangular Series in Namibia 2026",
+      "matchType": "t20",
+      "status": "Tanzania Women opt to bat",
+      "venue": "High Performance Oval, Windhoek",
+      "date": "2026-07-25",
+      "dateTimeGMT": "2026-07-25T07:30:00",
+      "teams": [
+        "Namibia Women",
+        "Tanzania Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Namibia Women",
+          "shortname": "NAMW",
+          "img": "https://g.cricapi.com/iapi/1128-637877082812217889.webp?w=48"
+        },
+        {
+          "name": "Tanzania Women",
+          "shortname": "TAN-W",
+          "img": "https://g.cricapi.com/iapi/3614-638101761273860958.webp?w=48"
+        }
+      ],
+      "series_id": "3014a459-6e69-4f64-86eb-2f30a2cdbd0b",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    }
+  ],
+  "status": "success",
+  "info": {
+    "hitsToday": 1,
+    "hitsUsed": 1,
+    "hitsLimit": 100,
+    "credits": 0,
+    "server": 18,
+    "offsetRows": 0,
+    "totalRows": 15880,
+    "queryTime": 27.5346,
+    "s": 0,
+    "cache": 1
+  }
+}

@@ -1,0 +1,5 @@
+aws_region            = "ap-south-1"
+project_name          = "cricket-pipeline"
+cricket_api_key = "df8e6c82-2f3f-475b-9657-5261f7dfeab7"
+cricket_api_base_url  = "https://api.cricapi.com/v1"
+s3_bucket_name = "cricket-pipeline-raw-df8e6c82"

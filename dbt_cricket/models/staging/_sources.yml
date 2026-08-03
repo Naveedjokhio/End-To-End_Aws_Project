@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: cricket_processed
+    database: awsdatacatalog
+    schema: cricket_processed_db
+    tables:
+      - name: matches
+      - name: series
+      - name: live_scorecards

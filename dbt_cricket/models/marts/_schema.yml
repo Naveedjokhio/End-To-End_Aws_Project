@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: mart_match_summary
+    description: "Har match ka summary, series info k sath joined"
+    columns:
+      - name: match_id
+        description: "Unique match identifier"
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_live_score_snapshot
+    description: "Har live match ka sirf latest score snapshot (deduplicated)"
+    columns:
+      - name: match_id
+        description: "Unique match identifier"
+        tests:
+          - unique
+          - not_null

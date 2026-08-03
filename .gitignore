@@ -1,0 +1,13 @@
+dbt_venv/
+kafka_venv/
+.dlt/secrets.toml
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+__pycache__/
+target/
+logs/
+*.zip
+node_modules/
+response.json
+latest_current.json
